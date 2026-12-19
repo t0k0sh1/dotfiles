@@ -2,6 +2,7 @@
 # PATH
 # ============================
 export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
+export PATH="/opt/homebrew/opt/sqlite/bin:$PATH"
 export PATH="$PATH:$HOME/.antigravity/antigravity/bin"
 # pnpm
 export PNPM_HOME="/Users/t0k0sh1/Library/pnpm"
