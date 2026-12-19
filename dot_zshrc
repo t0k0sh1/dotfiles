@@ -35,10 +35,6 @@ zinit light-mode for \
 
 ### End of Zinit's installer chunk
 
-if [ -e '/nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh' ]; then
-  . '/nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh'
-fi
-
 # default
 export ZENO_GIT_CAT="cat"
 # git file preview with color
